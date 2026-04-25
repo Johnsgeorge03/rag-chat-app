@@ -69,7 +69,7 @@ docker compose up --build
 
 `http://localhost:8000/docs`
 
-Docker Compose is pinned to the project name `rag-chat-app`, so renaming the parent folder will not create a second set of Compose resources. Qdrant is published on host ports `6335` and `6336` to avoid conflicts with tools already using `6333`/`6334`. The backend still talks to Qdrant internally at `http://qdrant:6333`.
+Docker Compose is pinned to the project name `rag-chat-app`, so renaming the parent folder will not create a second set of Compose resources. Qdrant is published on host ports `6335` and `6336`. The backend talks to Qdrant internally at `http://qdrant:6333`.
 
 ## API Endpoints
 
